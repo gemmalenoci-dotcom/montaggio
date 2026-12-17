@@ -44,6 +44,16 @@
 .sec.impara .micro{margin-top:14px}
 </style>
 <style data-l16t>
+.l16t-in.ct-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;background:#F5F3EE;box-shadow:6px 7px 0 #7C3AED}
+.ct-img{display:block}.ct-img img{display:block;width:100%;height:auto}
+.ct-txt{padding:26px 30px 28px;text-align:left}
+.ct-tag{display:inline-block;background:#7C3AED;color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 12px}
+.ct-t{margin:12px 0 0;font-weight:900;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.12;color:var(--ink)}
+.ct-s{margin:12px 0 0;font-size:16.5px;line-height:1.5;color:var(--ink)}
+.ct-btns{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.ct-btns .l16t-btn{background:#7C3AED}
+.ct-sec{font-weight:800;color:var(--ink);text-decoration:none;border-bottom:2px solid rgba(124,58,237,.5)}
+@media(max-width:820px){.l16t-in.ct-in{grid-template-columns:1fr;box-shadow:4px 5px 0 #7C3AED}.ct-txt{padding:18px 18px 22px}}
 .l16t{padding:18px 16px 0}
 .l16t *{box-sizing:border-box}
 .l16t-in{max-width:1120px;margin:0 auto;background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:6px 7px 0 #CD2471;overflow:hidden}
@@ -66,7 +76,7 @@
 </head>
 <body>
 
-<a class="strip" data-live href="https://club.unlikeacademy.it/c/dirette/editor-video-stratego-e2f5276a-fdee-4ac8-8f8b-c9af76ed758f?utm_source=montaggio&amp;utm_medium=striscia&amp;utm_campaign=live-16-12" target="_blank" rel="noopener"><b>Live gratuita</b> mercoledì 16/12 alle 18:30 · editing video con Claude e Stratego · <u>Partecipa</u></a><script data-striscia>(function(){var s=document.querySelector('a[data-live]');if(!s)return;var t=Date.now();if(t<Date.UTC(2026,11,16,17,30))return;if(t<Date.UTC(2026,11,16,18,30)){s.innerHTML='<b>In diretta adesso</b> · editing video con Claude e Stratego · <u>Entra</u>';return;}s.href='#stratego';s.removeAttribute('target');s.innerHTML='<b>Novità</b> · Stratego è uscito · <u>Scoprilo</u>';})()</script>
+<a class="strip" data-creator href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=striscia" target="_blank" rel="noopener"><b>Novità</b> · Stratego Creator è disponibile: la tua AI monta i tuoi video<span data-fino31>, e fino al 31 dicembre senza consumare crediti</span> · <u>Guarda come funziona</u></a><script data-striscia>(function(){if(Date.now()>=Date.UTC(2026,11,31,23,0))document.querySelectorAll('[data-fino31]').forEach(function(e){e.remove()})})()</script>
 
 <header class="wrap hd">
   <img src="assets/logo/logo.webp" alt="Unlike Academy" width="768" height="158">
@@ -74,24 +84,20 @@
 </header>
 
 <main>
-<!-- LIVE 16/12 · riquadro in alto con countdown (copertina della live): durante la diretta cambia, dopo le 19:30 italiane del 16/12 sparisce da sola -->
-<section class="l16t" id="live-top" aria-label="Live gratuita del 16 dicembre">
-<div class="l16t-in">
-  <a class="l16t-cop" href="https://club.unlikeacademy.it/c/dirette/editor-video-stratego-e2f5276a-fdee-4ac8-8f8b-c9af76ed758f?utm_source=montaggio&amp;utm_medium=countdown-alto&amp;utm_campaign=live-16-12" target="_blank" rel="noopener"><img src="assets/img/live-16-dicembre.jpg" alt="Live gratuita Editing video con Claude e Stratego, mercoledì 16 dicembre alle 18:30, con Gemma ed Emilia" width="1680" height="600" fetchpriority="high"></a>
-  <div class="l16t-bar" id="l16t-bar">
-    <div class="l16t-cd">
-      <span class="l16t-lab" id="l16t-lab">Mancano alla live</span>
-      <div class="l16t-ns" id="l16t-ns" role="timer">
-        <span class="l16t-n"><b id="l16t-g">--</b><i>giorni</i></span>
-        <span class="l16t-n"><b id="l16t-h">--</b><i>ore</i></span>
-        <span class="l16t-n"><b id="l16t-m">--</b><i>minuti</i></span>
-        <span class="l16t-n"><b id="l16t-s">--</b><i>secondi</i></span>
-      </div>
-    </div>
-    <a class="l16t-btn" id="l16t-btn" href="https://club.unlikeacademy.it/c/dirette/editor-video-stratego-e2f5276a-fdee-4ac8-8f8b-c9af76ed758f?utm_source=montaggio&amp;utm_medium=countdown-alto&amp;utm_campaign=live-16-12" target="_blank" rel="noopener">Partecipa alla live, è gratis</a>
+<!-- STRATEGO CREATOR · riquadro in alto (dal 17/12/2026): le righe data-fino20 e data-fino31 spariscono da sole dopo il 20/12 e il 31/12 (ora italiana) -->
+<section class="l16t" id="creator-top" aria-label="Stratego Creator è disponibile">
+<div class="l16t-in ct-in">
+  <a class="ct-img" href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=riquadro-alto" target="_blank" rel="noopener"><img src="assets/img/stratego-creator-editor.jpg" alt="Stratego Creator, l'editor video di Stratego: dal girato al video montato con la tua AI" width="1200" height="1180" fetchpriority="high"></a>
+  <div class="ct-txt">
+    <span class="ct-tag">Novità · disponibile da adesso</span>
+    <p class="ct-t">Stratego Creator: tu giri, la tua AI monta il video</p>
+    <p class="ct-s">È l'editor video di Stratego, la piattaforma che abbiamo creato noi<br>Carichi le clip, scegli uno stile e la tua AI, Claude o ChatGPT, monta il video con tagli, zoom, sottotitoli e scritte, togliendo silenzi ed errori<br>Poi lo ritocchi come vuoi, a mano o chiedendolo a lei</p>
+    <p class="ct-s" data-fino31><b>Fino al 31 dicembre</b> chi entra monta i video senza consumare crediti, per tutto il tempo in cui resta con noi</p>
+    <p class="ct-s" data-fino20>E fino a domenica 20 dicembre alle 23:59 (ora italiana) ci sono gli sconti della live: codice <b>EDITOR40</b> sul primo mese, e il 20% in meno su tutto il primo anno con l'annuale</p>
+    <div class="ct-btns"><a class="l16t-btn" href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=riquadro-alto" target="_blank" rel="noopener">Guarda come funziona</a><a class="ct-sec" href="https://club.unlikeacademy.it/c/dirette/editor-video-stratego-e2f5276a-fdee-4ac8-8f8b-c9af76ed758f?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=riquadro-alto" target="_blank" rel="noopener">Guarda la registrazione della live</a></div>
   </div>
 </div>
-<script>(function(){var s=document.getElementById('live-top');if(!s)return;var T=Date.UTC(2026,11,16,17,30),E=Date.UTC(2026,11,16,18,30);var g=document.getElementById('l16t-g'),h=document.getElementById('l16t-h'),m=document.getElementById('l16t-m'),c=document.getElementById('l16t-s'),lab=document.getElementById('l16t-lab'),btn=document.getElementById('l16t-btn'),bar=document.getElementById('l16t-bar'),iv;function p(n){return n<10?'0'+n:''+n}function tick(){var t=Date.now();if(t>=E){s.remove();clearInterval(iv);return}if(t>=T){bar.classList.add('l16t-live');lab.textContent='In diretta adesso';btn.textContent='Entra nella diretta';return}var d=T-t;g.textContent=Math.floor(d/864e5);h.textContent=p(Math.floor(d%864e5/36e5));m.textContent=p(Math.floor(d%36e5/6e4));c.textContent=p(Math.floor(d%6e4/1e3))}tick();iv=setInterval(tick,1000)})();</script>
+<script>(function(){var t=Date.now();if(t>=Date.UTC(2026,11,20,23,0))document.querySelectorAll('[data-fino20]').forEach(function(e){e.remove()});if(t>=Date.UTC(2026,11,31,23,0))document.querySelectorAll('[data-fino31]').forEach(function(e){e.remove()})})();</script>
 </section>
 
 <section class="hero">
@@ -101,7 +107,7 @@
       <h1>Video con l'<mark>AI</mark>, <em>senza buttare soldi</em></h1>
       <p class="sub">Quale strumento collegare a Claude o a ChatGPT, cosa chiedergli e quanto costa davvero. Prima però ti do la cosa che nessuno strumento fa al posto tuo: <b>sapere che video ti serve</b></p>
       <div class="liveblk" data-live-blocco><span class="lv-tag">Live gratuita · giovedì 26/11 · 19:30</span><p class="lv-t">Clienti dai social nel 2027</p><p class="lv-s">Ti mostriamo Stratego dal vivo, e chi partecipa potrà provare in anteprima lo strumento che stiamo costruendo per fare l'editing dentro Stratego, e lo usi nel tuo Claude o nel tuo ChatGPT</p><a class="lv-b" href="https://black.unlikeacademy.it/?utm_source=montaggio&amp;utm_medium=blocco-hero&amp;utm_campaign=bf26&amp;utm_content=index" target="_blank" rel="noopener">Iscriviti alla live, è gratis <span aria-hidden="true">&rarr;</span></a></div>
-<p class="novita"><span class="tag">Novità</span><span>Stratego, il consulente social AI che abbiamo creato noi, ti dice già che video fare · Con Stratego Creator, il suo editor video, li monti lì e li correggi tu: tagli, scritte, stile, nel tuo Claude o nel tuo ChatGPT · <a href="#stratego">Scopri Stratego</a></span></p>
+<p class="novita"><span class="tag">Novità</span><span>Stratego, la piattaforma che abbiamo creato noi, ti dice che video fare, e da adesso con <b>Stratego Creator</b> li monti lì: carichi il girato, scegli lo stile e la tua AI, Claude o ChatGPT, lo monta con tagli, zoom, sottotitoli e scritte, poi lo ritocchi tu · <a href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=novita" target="_blank" rel="noopener">Guarda come funziona</a></span></p>
       <!-- kit --><div class="kit"><span class="kt grande"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z" />
   <path d="m6.2 5.3 3.1 3.9" />
@@ -237,7 +243,7 @@
       <h3>Il limite che nessuno ti dice</h3>
       <div>
         <p>Con Claude o ChatGPT il video si fa, ma esce piatto: stessi sottotitoli e stesso stile di tutti. E una volta tagliato non puoi spostare un taglio o correggere una scritta senza rifare tutto</p>
-        <p>Per questo abbiamo creato <b>l'editor video dentro Stratego</b>, Stratego Creator: tagli, scritte e stile tuo, che correggi a mano. È in prova con le prime persone · <a href="#stratego">cos'è Stratego</a></p>
+        <p>Per questo abbiamo creato <b>l'editor video dentro Stratego</b>, Stratego Creator: tagli, scritte e stile tuo, che correggi a mano. Da adesso è disponibile per tutti · <a href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=paragrafo" target="_blank" rel="noopener">guarda come funziona</a></p>
       </div>
     </div>
     <div class="liveblk" data-live-blocco><span class="lv-tag">Live gratuita · giovedì 26/11 · 19:30</span><p class="lv-t">Vuoi vedere come lo stiamo risolvendo?</p><p class="lv-s">Nella live gratuita del 26/11 ti mostriamo Stratego dal vivo, e chi partecipa potrà provare in anteprima lo strumento che stiamo costruendo per fare l'editing dentro Stratego, e lo usi nel tuo Claude o nel tuo ChatGPT</p><a class="lv-b" href="https://black.unlikeacademy.it/?utm_source=montaggio&amp;utm_medium=blocco-limite&amp;utm_campaign=bf26&amp;utm_content=index" target="_blank" rel="noopener">Iscriviti alla live, è gratis <span aria-hidden="true">&rarr;</span></a></div>
@@ -380,7 +386,7 @@ Usa questa scheda per ogni scelta: cosa tagliare, come aprire, cosa scrivere a s
       <h2 class="sh">Gli strumenti montano, <em>la direzione no</em></h2>
       <p class="lead">Tutto quello che trovi qui funziona se sai già che video ti serve. <b>Stratego</b> è la piattaforma che abbiamo costruito in Unlike per crearti la strategia social e il piano editoriale: le domande te le fa lei, con il nostro metodo davanti. Tu resti la mente</p>
       <ul>
-        <li><b>Novità:</b> Stratego Creator, l'editor video di Stratego, per montare i tuoi video e correggere a mano tagli, scritte e stile</li>
+        <li><b>Novità, disponibile da adesso:</b> Stratego Creator, l'editor video di Stratego: carichi il girato e la tua AI lo monta, poi correggi a mano tagli, scritte e stile · <a href="https://stratego.social/stratego-creator?utm_source=montaggio&amp;utm_campaign=creator&amp;utm_medium=sezione" target="_blank" rel="noopener" style="color:inherit;font-weight:800">guarda come funziona</a></li>
         <li>Il piano del mese, con formato, obiettivo e gancio di ogni contenuto</li>
         <li>L'analisi dei tuoi video Instagram e TikTok, letti in ottica strategica: cosa funziona e cosa correggere</li>
         <li>Per il tuo profilo o, se sei SMM, per quelli di chi segui</li>
